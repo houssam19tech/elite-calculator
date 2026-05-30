@@ -1,0 +1,18 @@
+{
+  "name": "حاسبة النخبة",
+  "short_name": "Elite Calc",
+  "description": "حاسبة أنيقة بتصميم زجاجي عصري وسجل عمليات لحساباتك اليومية.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
